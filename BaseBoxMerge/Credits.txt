@@ -1,0 +1,6 @@
+Base Box Merge 1.0.0
+Palworld.BaseBoxMerge
+GitHub  https://github.com/lzl-future
+
+An independent single-player chest organizer for Palworld.
+Requires UE4SS for Palworld. The loader and game assets are not distributed in this package.
